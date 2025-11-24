@@ -1,0 +1,13 @@
+User-agent: Googlebot
+Allow: /
+Disallow: /login/
+Disallow: /forgetpassword/
+Disallow: /account/information/
+Disallow: /account/center/
+Disallow: /account/setting/
+Disallow: /msgList/
+
+User-agent: *
+Sitemap: https://www.BTDUex.com/sitemap.xml
+
+

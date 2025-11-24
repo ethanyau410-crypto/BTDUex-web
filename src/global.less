@@ -1,0 +1,2059 @@
+.maxWidth {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+// @media (min-width: 1680px) {
+//     #app{
+//         min-width: 1472px;
+//     }
+//     .maxWidth{
+//         max-width: 1472px;
+//     }
+// }
+@media (max-width: 1472px) {
+  .maxWidth {
+    max-width: 1240px;
+  }
+}
+
+@media (max-width: 750px) {
+
+  #app,
+  .maxWidth,
+  html,
+  body {
+    min-width: 10rem;
+  }
+}
+
+
+@up: #17C886;
+@down: #FB595E;
+@primary-color: #07F0FF;
+
+.theme-default {
+  /* 默认主题的颜色 */
+  --primary-color: #07F0FF;
+  --primary-color-85: rgba(7, 240, 255, 0.85);
+  --primary-hover: #07F0FF;
+  --primary-blue: #07F0FF;
+  --primary-text-color: #00BFDD;
+
+  /* 背景颜色 */
+  --background-color: #ffffff;
+  --background-primary-color: var(--primary-color);
+  --background-primary-color-85: var(--primary-color-85);
+  --background-grey-color: #EEF1F8;
+  --background-dark: #ffffff;
+  --background-light-grey: #f7f8fa;
+  --background-light-blue: #f8fbff;
+  --background-section: #f4f6f8;
+  --background-input: #F3F3F5;
+  --background-input-dark: #f8f9fa;
+  --background-input-gray: #F3F3F5;
+  --background-tablecell-bg: rgba(33, 150, 243, 0.08);
+  --background-select-bg: rgba(33, 150, 243, 0.08);
+  --background-meun-bg: #F3F3F5;
+  --background-select-menu-bg: rgba(33, 150, 243, 0.08);
+
+  /* 按钮颜色 */
+  --button-primary-color: var(--primary-color);
+  --button-primary-hover-color: var(--primary-color-85);
+  --button-error-color: #FB595E;
+  --button-grey-bg: #eef1f8;
+  --button-info-bg: rgba(33, 150, 243, 0.08);
+  --button-success-bg: #07F0FF;
+  /* 边框颜色 */
+  --border-color: #e7e9f2;
+  --border-primary-color: var(--primary-color);
+  --border-light: #c2c8d4;
+  --border-dark: #1c1a1c;
+  --border-grey: #ECECEC;
+  --border-cyan: #00D9FF;
+
+  /* 涨跌颜色 */
+  --up-color: #2eaf70;
+  --down-color: #e34949;
+  --up-bg-color-12: rgba(46, 175, 112, 0.12);
+  --down-bg-color-12: rgba(227, 73, 73, 0.12);
+  --trend-up: #00b090;
+  --trend-down: #f95a50;
+  --buy-button-color: #45B68D;
+  --warning-color: #febc2e;
+  --warning-background: rgba(254, 188, 46, 0.12);
+
+  /* 文字颜色 */
+  --font-primary-color: var(--primary-text-color);
+  --font-default-color: #5e697b;
+  --font-lv2-color: #222533;
+  --font-button-white-color: #ffffff;
+  --font-white: #141414;
+  --font-light-white: #141414;
+  --font-black: #1c1c1c;
+  --font-dark-black: #1c1c1e;
+  --font-title: #141414;
+  --font-subtitle: #8d93a6;
+  --font-muted: #909090;
+  --font-secondary: #242633;
+  --font-hint: #9a9fb4;
+  --font-light-gray: #73799a;
+  --font-medium-gray: #838282;
+  --font-dark-gray: #666666;
+  --font-ultra-dark: #04091a;
+  --font-neutral: #999999;
+  --font-border-gray: #b5b7c4;
+  --font-content: #333330;
+  --font-disabled: #c8c9cc;
+  --font-lang: #777E90;
+  --font-secondary-gray: #777E90;
+  --text-primary-color: #141414;
+  --text-action-color: #777E90;
+
+
+
+  /* 背景扩展颜色 */
+  --background-pure-white: #ffffff;
+  --background-pure-black: #000000;
+  --background-hover-light: #f8fbff;
+  --background-disabled: #eef1f8;
+  --background-table-row: #ffffff;
+  --background-secondary: #ffffff;
+  --background-inline-bg: #f0f0f0;
+  --background-table-hover: rgba(33, 150, 243, 0.12);
+  --background-card-dark: #f5f5f5;
+  --background-card-gray: #EDF7FE;
+  --background-white: #ffffff;
+  --background-grey-2: #1A1D21;
+  /* 日期选择器黑色主题变量 */
+  --date-picker-bg: #1b3e6f;
+  --date-picker-input-bg: #19466f;
+  --date-picker-dark-bg: #040d27;
+  --date-picker-border: #93bee7;
+  --date-picker-input-border: #75ebf2;
+  --date-picker-text-primary: #ffffff;
+  --date-picker-text-secondary: #c3e3ec;
+  --date-picker-text-accent: #75ebf2;
+  --date-picker-text-available: #6ce6cb;
+  --date-picker-button-bg: #4c77b3;
+  --date-picker-button-hover: #5a8bc4;
+  --date-picker-button-primary: #1475e3;
+  --date-picker-button-secondary: #6397d1;
+  --date-picker-range-bg: #4c77b3;
+  --date-picker-table-border: #293f6f;
+
+  /* 边框扩展颜色 */
+  --border-light-gray: #f1f1f1;
+  --border-medium-gray: #f2f2f2;
+  --border-section: #f4f6f8;
+  --border-tooltip: #b5b7c4;
+  --border-tag-gray: #ECECEC;
+  --border-card-gray: rgba(33, 150, 243, 0.04);
+  --box-shadow-color: rgba(0, 0, 0, 0.1);
+
+  /* 状态扩展颜色 */
+  --status-error: #df3f3f;
+  --status-error-light: #ffe2e2;
+  --status-success: #00c27a;
+  --status-notification: #ef5656;
+  --status-info: #8fcfff;
+  --security-level-2: #FEBC2E;
+  --security-level-3: #45B68D;
+  --background-error-light: #fff2f2;
+  --background-hover-menu: #f5f5f5;
+  --icon-hover-cyan: #07F0FF;
+
+  /* 图标颜色 */
+  --icon-color: #000000;
+
+  /* 字体族定义 */
+  --font-family-montserrat: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-family-default: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  /* 阴影颜色 */
+  --box-shadow-light: 0px 0px 10px 0px rgba(0, 0, 0, 0.08);
+  --box-shadow-medium: 0px 2px 8px rgba(0, 0, 0, 0.15);
+
+  /* 遮罩颜色 */
+  --mask-background: rgba(0, 0, 0, 0.45);
+  --modal-background: #ffffff;
+  --loading-mask: rgba(255, 255, 255, 0.8);
+
+  /* 按钮新增颜色 */
+  --button-login-bg: #23262F;
+  --button-register-bg: #07F0FF;
+  --button-login-active: #07F0FF;
+  --button-banner-bg: #ffffff;
+  --button-banner-color: #000000;
+  --button-banner-hover: #f5f5f5;
+  --button-banner-border: #e1e1e1;
+
+  /* 悬浮主题颜色 */
+  --floating-dark-color: #2B2F39;
+  --floating-light-color: #f8f9fa;
+
+  /* 表格悬浮颜色 */
+  --table-hover-dark: #111214;
+  --table-hover-light: #f5f7fa;
+  --slider-background-color: #ECECEC;
+}
+
+.theme-dark {
+  /* 黑色主题的颜色 */
+  --primary-color: #07F0FF;
+  --primary-color-85: rgba(7, 240, 255, 0.85);
+  --primary-hover: #1CF5FF;
+  --primary-blue: #00D9FF;
+  --primary-text-color: #00BFDD;
+
+  /* 背景颜色 */
+  --background-color: #1a1a1a;
+  --background-primary-color: var(--primary-color);
+  --background-primary-color-85: var(--primary-color-85);
+  --background-grey-color: #2a2a2a;
+  --background-dark: #000000;
+  --background-light-grey: #2d2d2d;
+  --background-light-blue: #252525;
+  --background-section: #222222;
+  --background-inline-bg: #23262F;
+  --background-input: #23262F;
+  --background-input-dark: #141414;
+  --background-input-gray: #23262F;
+  --background-tablecell-bg: #18191D;
+  --background-select-bg: rgba(119, 126, 144, 0.10);
+  --background-meun-bg: #18191D;
+  --background-select-menu-bg: #23262F;
+
+  /* 按钮颜色 */
+  --button-primary-color: var(--primary-color);
+  --button-primary-hover-color: var(--primary-color-85);
+  --button-error-color: #FB595E;
+  --button-grey-bg: #3a3a3a;
+  --button-info-bg: #23262F;
+  --button-success-bg: #ffffff;
+
+  /* 边框颜色 */
+  --border-color: #404040;
+  --border-primary-color: var(--primary-color);
+  --border-light: #555555;
+  --border-dark: #2a2a2a;
+  --border-grey: #232323;
+  --border-medium: #404040;
+  --border-cyan: #07F0FF;
+
+  /* 涨跌颜色 */
+  --up-color: #2eaf70;
+  --down-color: #e34949;
+  --up-bg-color-12: rgba(46, 175, 112, 0.12);
+  --down-bg-color-12: rgba(227, 73, 73, 0.12);
+  --trend-up: #00b090;
+  --trend-down: #f95a50;
+  --buy-button-color: #45B68D;
+  --warning-color: #febc2e;
+  --warning-background: rgba(254, 188, 46, 0.2);
+
+  /* 文字颜色 */
+  --font-primary-color: var(--primary-text-color);
+  --font-default-color: #b0b0b0;
+  --font-lv2-color: #e0e0e0;
+  --font-button-white-color: #ffffff;
+  --font-white: #ffffff;
+  --font-light-white: #f3f3f3;
+  --font-black: #1c1c1c;
+  --font-dark-black: #ffffff;
+  --font-title: #ffffff;
+  --font-subtitle: #b0b0b0;
+  --font-muted: #888888;
+  --font-secondary: #cccccc;
+  --font-hint: #999999;
+  --font-light-gray: #b0b0b0;
+  --font-medium-gray: #cccccc;
+  --font-dark-gray: #aaaaaa;
+  --font-ultra-dark: #ffffff;
+  --font-neutral: #888888;
+  --font-border-gray: #555555;
+  --font-content: #e0e0e0;
+  --font-disabled: #777E90;
+  --font-lang: #777E90;
+  --font-secondary-gray: #B3B3B3;
+  --text-primary-color: #ffffff;
+  --text-action-color: #ffffff;
+
+  /* 背景扩展颜色 */
+  --background-pure-white: #000000;
+  --background-pure-black: #000000;
+  --background-hover-light: #1a1a1a;
+  --background-disabled: #2a2a2a;
+  --background-table-row: #18191D;
+  --background-secondary: #18191D;
+  --background-inline-bg: #232323;
+  --background-table-hover: #23262F;
+  --background-card-dark: #141414;
+  --background-card-gray: #141414;
+  --background-white: #ffffff;
+  --background-grey-2: #1A1D21;
+
+  /* 日期选择器黑色主题变量 */
+  --date-picker-bg: #1a1a1a;
+  --date-picker-input-bg: #23262F;
+  --date-picker-dark-bg: #141414;
+  --date-picker-border: #404040;
+  --date-picker-input-border: #07F0FF;
+  --date-picker-text-primary: #ffffff;
+  --date-picker-text-secondary: #cccccc;
+  --date-picker-text-accent: #07F0FF;
+  --date-picker-text-available: #00D9FF;
+  --date-picker-button-bg: #2a2a2a;
+  --date-picker-button-hover: #3a3a3a;
+  --date-picker-button-primary: #07F0FF;
+  --date-picker-button-secondary: #00D9FF;
+  --date-picker-range-bg: #2a2a2a;
+  --date-picker-table-border: #404040;
+
+  /* 边框扩展颜色 */
+  --border-light-gray: #404040;
+  --border-medium-gray: #383838;
+  --border-section: #333333;
+  --border-tooltip: #555555;
+  --border-tag-gray: #232323;
+  --border-card-gray: #232323;
+  --box-shadow-color: rgba(255, 255, 255, 0.1);
+
+  /* 状态扩展颜色 */
+  --status-error: #E8503A;
+  --status-error-light: #3A242A;
+  --status-success: #00c27a;
+  --status-notification: #f95a50;
+  --status-info: #07F0FF;
+  --security-level-2: #FEBC2E;
+  --security-level-3: #45B68D;
+  --background-error-light: #3A242A;
+  --background-hover-menu: #1D1F26;
+  --icon-hover-cyan: #07F0FF;
+
+  /* 图标颜色 */
+  --icon-color: #ffffff;
+
+  /* 字体族定义 */
+  --font-family-montserrat: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-family-default: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  /* 阴影颜色 */
+  --box-shadow-light: 0px 0px 10px 0px rgba(255, 255, 255, 0.08);
+  --box-shadow-medium: 0px 2px 8px rgba(255, 255, 255, 0.15);
+
+  /* 遮罩颜色 */
+  --mask-background: rgba(0, 0, 0, 0.65);
+  --modal-background: #18191D;
+  --loading-mask: rgba(0, 0, 0, 0.8);
+
+  /* 按钮新增颜色 */
+  --button-login-bg: #23262F;
+  --button-register-bg: #07F0FF;
+  --button-login-active: #07F0FF;
+  --button-banner-bg: #ffffff;
+  --button-banner-color: #000000;
+  --button-banner-hover: #f0f0f0;
+  --button-banner-border: #333333;
+
+  /* 悬浮主题颜色 */
+  --floating-dark-color: #2B2F39;
+  --floating-light-color: #f8f9fa;
+
+  /* 表格悬浮颜色 */
+  --table-hover-dark: #111214;
+  --table-hover-light: #f5f7fa;
+  --slider-background-color: #777E90;
+}
+
+@font-primary-color: var(--font-primary-color);
+
+body {
+  height: 100vh;
+  background-color: var(--background-pure-white);
+
+  button {
+    border: none;
+    outline: none;
+    cursor: pointer;
+  }
+
+  .el-button {
+    color: var(--font-primary-color);
+  }
+
+  .m-btn {
+    font-size: 18px;
+    color: #ffffff;
+    border-radius: 4px;
+    height: 45px;
+    line-height: 45px;
+    background: var(--background-primary-color);
+  }
+
+
+}
+
+/* Montserrat 字体全局样式 */
+.montserrat {
+  font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.montserrat-regular {
+  font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.montserrat-medium {
+  font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+  font-weight: 500;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.montserrat-bold {
+  font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+  font-weight: 700;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 字体颜色组合类 */
+.montserrat-black {
+  font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+  color: var(--font-black) !important;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.montserrat-white {
+  font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+  color: var(--font-white) !important;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.montserrat-primary {
+  font-family: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+  color: var(--font-primary-color) !important;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* SVG 图片清晰度优化 */
+.svg-crisp {
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: -moz-crisp-edges;
+  image-rendering: crisp-edges;
+  image-rendering: pixelated;
+  transform: translateZ(0);
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  shape-rendering: crispEdges;
+}
+
+/* 通用图片优化 */
+.image-crisp {
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
+  transform: translateZ(0);
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.el-checkbox {
+  color: var(--font-dark-black);
+
+  .el-checkbox__inner {
+    background-color: var(--background-dark) !important;
+    border: 1px solid #B3B3B3 !important;
+    border-radius: 50%;
+  }
+
+  .el-checkbox__input.is-checked .el-checkbox__inner::after {
+    border-color: #000000 !important;
+  }
+}
+
+.el-tabs__item.is-active,
+.el-tabs__active-bar,
+.el-checkbox__input.is-checked+.el-checkbox__label,
+.el-checkbox__input.is-checked .el-checkbox__inner,
+.el-checkbox__input.is-indeterminate .el-checkbox__inner {
+  color: var(--font-primary-color) !important;
+}
+
+/* tabs字体颜色 - 强制覆盖Element UI默认样式 */
+.el-tabs__item {
+  color: var(--font-hint) !important;
+}
+
+.el-tabs__item.is-active {
+  color: var(--font-white) !important;
+}
+
+.el-tabs .el-tabs__item {
+  color: var(--font-hint) !important;
+}
+
+.el-tabs .el-tabs__item.is-active {
+  color: var(--font-white) !important;
+}
+
+.el-tabs .el-tabs__item:hover {
+  color: var(--font-white) !important;
+}
+
+/* 更具体的选择器来覆盖Element UI */
+.el-tabs--top .el-tabs__item {
+  color: var(--font-hint) !important;
+}
+
+.el-tabs--top .el-tabs__item.is-active {
+  color: var(--font-white) !important;
+}
+
+.el-tabs--top .el-tabs__item:hover {
+  color: var(--font-white) !important;
+}
+
+/* 针对所有可能的tabs类型 */
+.el-tabs--card .el-tabs__item,
+.el-tabs--border-card .el-tabs__item {
+  color: var(--font-hint) !important;
+}
+
+.el-tabs--card .el-tabs__item.is-active,
+.el-tabs--border-card .el-tabs__item.is-active {
+  color: var(--font-white) !important;
+}
+
+.el-button--info {
+  color: var(--font-lang) !important;
+
+  &:hover {
+    color: var(--font-white) !important;
+  }
+}
+
+/* tabs下划线样式调整 */
+.el-tabs__active-bar {
+  height: 4px !important;
+  /* 增加下划线高度，可选值：2px, 3px, 4px, 5px */
+  background-color: var(--primary-color) !important;
+  border-radius: 2px !important;
+  /* 添加圆角让下划线更美观 */
+}
+
+.el-tabs--top .el-tabs__active-bar {
+  height: 3px !important;
+  background-color: var(--primary-color) !important;
+  border-radius: 2px !important;
+}
+
+/* 确保下划线在不同类型的tabs中都生效 */
+.el-tabs--card .el-tabs__active-bar,
+.el-tabs--border-card .el-tabs__active-bar {
+  height: 4px !important;
+  background-color: var(--primary-color) !important;
+  border-radius: 2px !important;
+}
+
+.el-checkbox__input.is-checked .el-checkbox__inner,
+.el-checkbox__input.is-indeterminate .el-checkbox__inner {
+  background-color: var(--primary-color) !important;
+  border-color: var(--primary-color) !important;
+}
+
+.el-input.is-active .el-input__inner,
+.el-input__inner:focus {
+  border-color: var(--primary-color);
+}
+
+.el-select-dropdown__item.selected {
+  color: var(--primary-text-color) !important;
+}
+
+.el-select .el-input__inner:focus {
+  border-color: var(--primary-color);
+}
+
+// .el-button:focus,
+// .el-button:hover {
+//   color: var(--font-primary-color) !important;
+//   border-color:  var(--border-primary-color) ;
+// }
+.el-button--text:hover {
+  color: var(--font-primary-color) !important;
+}
+
+.el-tabs__item:hover {
+  color: var(--font-white) !important;
+}
+
+.el-button--primary:focus,
+.el-button--primary:hover {
+  color: var(--font-white);
+}
+
+// el-button loading 状态全局样式 - 简化版
+.el-button.is-loading {
+  background-color: var(--background-input) !important;
+  border-color: var(--background-input) !important;
+
+  &::before,
+  &::after {
+    display: none !important;
+  }
+}
+
+// 文本按钮和验证码按钮 loading 状态 - 透明背景，灰色图标
+.el-button--text.is-loading,
+.code-button.is-loading,
+.account_mask_card .el-button.is-loading {
+  background: transparent !important;
+  border-color: transparent !important;
+
+  &::before,
+  &::after {
+    display: none !important;
+  }
+
+  .el-icon-loading {
+    color: var(--font-subtitle) !important;
+  }
+
+  span {
+    color: var(--font-subtitle) !important;
+  }
+}
+
+// 使用深度选择器覆盖
+// /deep/ .el-button--text.is-loading,
+// ::v-deep .el-button--text.is-loading {
+//   background-color: transparent !important;
+//   background: transparent !important;
+
+//   &::before,
+//   &::after {
+//     background-color: transparent !important;
+//     background: transparent !important;
+//   }
+// }
+
+.el-message-box {
+  padding-bottom: 24px !important;
+  background-color: var(--background-secondary) !important;
+  border: none !important;
+  border-radius: 20px !important;
+
+  .el-message-box__header {
+    padding: 22px 24px 18px !important;
+
+    .el-message-box__title {
+      color: var(--font-white) !important;
+    }
+  }
+
+  .el-message-box__content {
+    color: var(--font-white) !important;
+  }
+
+  .el-button--primary:focus,
+  .el-button--primary:hover {
+    color: var(--font-white);
+  }
+
+  .el-message-box {
+    padding-bottom: 24px !important;
+    background-color: var(--background-secondary) !important;
+    border: none !important;
+    border-radius: 20px !important;
+
+    .el-message-box__header {
+      padding: 22px 24px 18px !important;
+
+      .el-message-box__title {
+        color: var(--font-white) !important;
+      }
+    }
+
+    .el-message-box__content {
+      color: var(--font-white) !important;
+    }
+
+    .el-message-box__btns {
+      .el-button {
+        border-radius: 50px;
+      }
+    }
+  }
+
+
+  .el-message-box__headerbtn {
+    right: 24px;
+    top: 22px;
+
+    .el-message-box__close {
+      font-weight: 700;
+    }
+  }
+
+  .el-message-box__content {
+    padding: 10px 24px !important;
+    padding-bottom: 24px !important;
+  }
+
+  .el-message-box__btns {
+    padding: 5px 24px 0 !important;
+    display: flex;
+    justify-content: center;
+
+    .el-button {
+      flex: 1;
+      height: 40px !important;
+      font-size: 14px !important;
+      border-radius: 32px;
+      border: none;
+      color: var(--font-lang);
+
+      &.el-button--default {
+        background-color: var(--background-disabled) !important;
+
+        &:hover {
+          color: var(--font-lang);
+        }
+      }
+
+      &.el-button--primary {
+        background-color: var(--background-primary-color) !important;
+
+        &:hover {
+          color: var(--font-black) !important;
+        }
+      }
+    }
+  }
+
+  .el-button--text {
+    color: var(--font-primary-color);
+  }
+
+  .el-dropdown-menu {
+    background-color: var(--background-secondary) !important;
+    border: 1px solid var(--border-light-gray) !important;
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.15) !important;
+    border-radius: 12px !important;
+    padding: 0.2rem;
+
+    .dropdown-title {
+      // padding: 0 20px;
+      font-weight: bold;
+      color: var(--font-primary-color);
+      border-bottom: 1px solid var(--border-light-gray);
+      cursor: default !important;
+    }
+  }
+
+  .el-popper[x-placement^=bottom] .popper__arrow::after {
+    border-bottom-color: var(--background-secondary) !important;
+  }
+
+  .el-dropdown-menu__item {
+    // color: var(--font-lv2-color) !important;
+    color: var(--font-lang) !important;
+
+    &:not(.is-disabled):hover {
+      background-color: var(--background-inline-bg) !important;
+      color: var(--font-white) !important;
+    }
+
+    &.active {
+      background-color: var(--button-info-bg) !important;
+      color: var(--text-primary-color) !important;
+
+      .lang-item {
+        color: var(--text-primary-color) !important;
+      }
+    }
+
+    // 覆盖 global.css 中的样式
+    &:not(.is-disabled):hover {
+      color: var(--font-white) !important;
+    }
+  }
+
+  // .is-mobile{
+  //   background: #F5F7FA;
+  // }  
+  .is-mobile .header_page {
+    background: none !important;
+    position: relative;
+    z-index: 99;
+  }
+
+  /* 日历样式 */
+  .picker-popper {
+    background: var(--background-secondary) !important;
+    color: var(--font-white);
+    border: 1px solid var(--date-picker-border) !important;
+
+    &.el-picker-panel,
+    &.el-time-panel {
+      border: 1px solid var(--date-picker-border) !important;
+    }
+
+    &.el-popper[x-placement^="bottom"] .popper__arrow::after {
+      border-bottom-color: var(--background-secondary);
+    }
+
+    .el-date-range-picker__time-header {
+      border-bottom: 1px solid var(--date-picker-border) !important;
+    }
+
+    .el-picker-panel__icon-btn {
+      width: 8px;
+      height: 10px;
+      color: var(--date-picker-button-primary) !important;
+    }
+
+    .el-input__inner {
+      background-color: var(--background-secondary) !important;
+      border: 1px solid var(--date-picker-input-border) !important;
+      color: var(--font-white) !important;
+    }
+
+    /* 日期范围选择器的输入框样式 */
+    .el-date-range-picker__editor .el-input__inner {
+      background-color: var(--background-secondary) !important;
+      border: 1px solid var(--date-picker-input-border) !important;
+      color: var(--font-white) !important;
+    }
+
+    /* 时间选择器的输入框样式 */
+    .el-date-range-picker__time-picker-wrap .el-input__inner {
+      background-color: var(--background-secondary) !important;
+      border: 1px solid var(--date-picker-input-border) !important;
+      color: var(--font-white) !important;
+    }
+
+    /* 覆盖所有可能的输入框样式 */
+    .el-picker-panel .el-input__inner {
+      background-color: var(--background-secondary) !important;
+      border: 1px solid var(--date-picker-input-border) !important;
+      color: var(--font-white) !important;
+    }
+
+    /* 输入框获得焦点时的样式 */
+    .el-input__inner:focus {
+      background-color: var(--background-secondary) !important;
+      border-color: var(--date-picker-input-border) !important;
+      color: var(--font-white) !important;
+    }
+
+    /* 输入框悬停时的样式 */
+    .el-input__inner:hover {
+      background-color: var(--background-secondary) !important;
+      border-color: var(--date-picker-input-border) !important;
+      color: var(--font-white) !important;
+    }
+
+    /* 输入框激活状态 */
+    .el-input.is-active .el-input__inner {
+      background-color: var(--background-secondary) !important;
+      border-color: var(--date-picker-input-border) !important;
+      color: var(--font-white) !important;
+    }
+
+    /* 输入框禁用状态 */
+    .el-input.is-disabled .el-input__inner {
+      background-color: var(--background-secondary) !important;
+      border-color: var(--date-picker-input-border) !important;
+      color: var(--font-white) !important;
+    }
+
+    /* 覆盖 Element UI 的默认输入框样式 */
+    .el-picker-panel .el-input__inner[style*="background"] {
+      background-color: var(--background-secondary) !important;
+    }
+
+    .el-date-range-picker__content.is-left,
+    .el-date-range-picker__content.is-right {
+      border-right: 1px solid var(--date-picker-border) !important;
+      background: var(--background-secondary);
+    }
+
+    .el-date-range-picker__header {
+      color: var(--font-white);
+    }
+
+    .el-date-table th {
+      color: var(--font-white);
+      border-bottom: 1px solid #293f6f !important;
+    }
+
+    .el-date-table td.available {
+      width: 14px;
+      height: 14px;
+      font-size: 12px;
+      font-family: Source Han Sans CN;
+      font-weight: bold;
+      color: var(--font-white);
+
+      &:hover {
+        color: var(--font-white);
+      }
+    }
+
+    .el-date-table td.next-month,
+    .el-date-table td.prev-month {
+      color: var(--font-default-color);
+    }
+
+    .el-date-table td.in-range div,
+    .el-date-table td.in-range div:hover,
+    .el-date-table.is-week-mode .el-date-table__row.current div,
+    .el-date-table.is-week-mode .el-date-table__row:hover div {
+      background-color: #4c77b3 !important;
+    }
+
+    .el-picker-panel__body-wrapper.el-picker-panel__body.el-date-range-picker__time-picker-wrap.el-date-range-picker__editor .el-input__inner {
+      background-color: var(--background-secondary) !important;
+      color: var(--font-white) !important;
+      border: 1px solid var(--date-picker-input-border) !important;
+
+      &:focus {
+        border-color: var(--date-picker-input-border) !important;
+        background-color: var(--background-secondary) !important;
+        color: var(--font-white) !important;
+      }
+    }
+
+    .el-picker-panel__footer {
+      background-color: var(--background-secondary) !important;
+
+      .el-picker-panel__link-btn {
+        background-color: var(--background-primary-color);
+        color: var(--font-white);
+
+        &:hover {
+          background-color: var(--background-primary-color);
+        }
+      }
+
+      .el-button {
+        width: 36px;
+        height: 18px;
+        font-size: 12px;
+        font-family: Source Han Sans CN;
+        font-weight: bold;
+        color: var(--font-white);
+      }
+
+      .el-button+.el-button {
+        width: 92px;
+        height: 40px;
+        background: var(--background-primary-color) !important;
+        // border: 1px solid #1475e3 !important;
+        border-radius: 20px !important;
+        color: var(--font-white) !important;
+        border: none
+      }
+
+      .el-button {
+        width: 92px;
+        height: 40px;
+        // border: 1px solid #1475e3;
+        border-radius: 4px;
+        background: var(--background-primary-color) !important;
+        color: var(--font-white) !important;
+      }
+
+      .el-button:hover {
+        background: var(--background-primary-color) !important;
+        color: var(--font-white) !important;
+      }
+
+      .el-button--text {
+        display: inline-block !important;
+        width: 92px;
+        height: 40px;
+        border: 1px solid var(--background-inline-bg);
+        border-radius: 20px !important;
+        background: transparent !important;
+        color: var(--font-white) !important;
+      }
+
+      .el-button.is-disabled.is-plain,
+      .el-button.is-disabled.is-plain:focus,
+      .el-button.is-disabled.is-plain:hover {
+        width: 92px;
+        height: 40px;
+        background: var(--background-primary-color) !important;
+        // border: 1px solid #1475e3 !important;
+        border-radius: 20px !important;
+      }
+
+      .el-button--text:hover {
+        background: rgba(99, 151, 209, 0.1) !important;
+        color: var(--font-white) !important;
+      }
+
+      .el-button--text.is-disabled,
+      .el-button--text.is-disabled:focus,
+      .el-button--text.is-disabled:hover,
+      .el-button--text:active {
+        display: inline-block !important;
+        background: transparent !important;
+        color: var(--font-white) !important;
+      }
+    }
+
+    /* 时间选择器样式 */
+    &.el-time-panel {
+      background-color: var(--background-secondary) !important;
+      border: 1px solid #93bee7 !important;
+
+      .el-time-spinner__item {
+        color: var(--font-default-color) !important;
+
+        &:hover:not(.disabled):not(.active) {
+          background: #4c77b3 !important;
+        }
+
+        &.active {
+          color: var(--font-white) !important;
+        }
+      }
+
+      .el-time-panel__btn {
+        color: var(--font-white) !important;
+
+        &.confirm {
+          background-color: #040d27 !important;
+          color: var(--font-white) !important;
+        }
+
+        &.cancel {
+          background-color: #040d27 !important;
+          color: var(--font-white) !important;
+        }
+      }
+
+      .el-time-panel__footer {
+        border-top: none !important;
+        background-color: var(--background-secondary) !important;
+      }
+
+      .el-time-panel__content::after,
+      .el-time-panel__content::before {
+        border-bottom: 1px solid #293f6f !important;
+        border-top: 1px solid #293f6f !important;
+      }
+
+      .el-time-panel__content {
+        background-color: var(--background-secondary) !important;
+      }
+    }
+  }
+
+  /* 独立的时间选择器样式 - 针对 el-time-panel el-popper */
+  .el-time-panel.el-popper {
+    background-color: var(--background-secondary) !important;
+    border: 1px solid #93bee7 !important;
+
+    .el-time-spinner__item {
+      color: var(--font-default-color) !important;
+
+      &:hover:not(.disabled):not(.active) {
+        background: #4c77b3 !important;
+      }
+
+      &.active {
+        color: var(--font-white) !important;
+      }
+    }
+
+    .el-time-panel__btn {
+      color: var(--font-white) !important;
+
+      &.confirm {
+        background-color: #040d27 !important;
+        color: var(--font-white) !important;
+      }
+
+      &.cancel {
+        background-color: #040d27 !important;
+        color: var(--font-white) !important;
+      }
+    }
+
+    .el-time-panel__footer {
+      border-top: none !important;
+      background-color: var(--background-secondary) !important;
+    }
+
+    .el-time-panel__content::after,
+    .el-time-panel__content::before {
+      border-bottom: 1px solid #293f6f !important;
+      border-top: 1px solid #293f6f !important;
+    }
+
+    .el-time-panel__content {
+      background-color: var(--background-secondary) !important;
+    }
+
+    /* 时间选择器的箭头样式 */
+    &.el-popper[x-placement^="bottom"] .popper__arrow::after {
+      border-bottom-color: var(--background-secondary) !important;
+    }
+
+    &.el-popper[x-placement^="top"] .popper__arrow::after {
+      border-top-color: var(--background-secondary) !important;
+    }
+
+    .el-icon-d-arrow-left {
+      color: var(--font-white) !important;
+    }
+
+    .el-button.is-disabled,
+    .el-button.is-disabled:focus,
+    .el-button.is-disabled:hover {
+      color: var(--font-white) !important;
+      margin-left: -20px !important;
+    }
+  }
+
+  /* 兼容旧的 date-popper 类名 */
+  .date-popper {
+    background: var(--background-secondary) !important;
+    color: var(--font-white);
+    border: 1px solid var(--date-picker-border) !important;
+
+    &.el-picker-panel,
+    &.el-time-panel {
+      border: 1px solid var(--date-picker-border) !important;
+    }
+
+    &.el-popper[x-placement^="bottom"] .popper__arrow::after {
+      border-bottom-color: var(--background-secondary);
+    }
+
+    .el-date-range-picker__time-header {
+      border-bottom: 1px solid var(--date-picker-border) !important;
+    }
+
+    .el-picker-panel__icon-btn {
+      width: 8px;
+      height: 10px;
+      color: var(--date-picker-button-primary) !important;
+    }
+
+    .el-input__inner {
+      background-color: var(--background-secondary) !important;
+      border: 1px solid var(--date-picker-input-border) !important;
+      color: var(--font-white) !important;
+    }
+
+    /* 日期范围选择器的输入框样式 */
+    .el-date-range-picker__editor .el-input__inner {
+      background-color: var(--background-secondary) !important;
+      border: 1px solid var(--date-picker-input-border) !important;
+      color: var(--font-white) !important;
+    }
+
+    /* 时间选择器的输入框样式 */
+    .el-date-range-picker__time-picker-wrap .el-input__inner {
+      background-color: var(--background-secondary) !important;
+      border: 1px solid var(--date-picker-input-border) !important;
+      color: var(--font-white) !important;
+    }
+
+    /* 覆盖所有可能的输入框样式 */
+    .el-picker-panel .el-input__inner {
+      background-color: var(--background-secondary) !important;
+      border: 1px solid var(--date-picker-input-border) !important;
+      color: var(--font-white) !important;
+    }
+
+    /* 输入框获得焦点时的样式 */
+    .el-input__inner:focus {
+      background-color: var(--background-secondary) !important;
+      border-color: var(--date-picker-input-border) !important;
+      color: var(--font-white) !important;
+    }
+
+    /* 输入框悬停时的样式 */
+    .el-input__inner:hover {
+      background-color: var(--background-secondary) !important;
+      border-color: var(--date-picker-input-border) !important;
+      color: var(--font-white) !important;
+    }
+
+    /* 输入框激活状态 */
+    .el-input.is-active .el-input__inner {
+      background-color: var(--background-secondary) !important;
+      border-color: var(--date-picker-input-border) !important;
+      color: var(--font-white) !important;
+    }
+
+    /* 输入框禁用状态 */
+    .el-input.is-disabled .el-input__inner {
+      background-color: var(--background-secondary) !important;
+      border-color: var(--date-picker-input-border) !important;
+      color: var(--font-white) !important;
+    }
+
+    /* 覆盖 Element UI 的默认输入框样式 */
+    .el-picker-panel .el-input__inner[style*="background"] {
+      background-color: var(--background-secondary) !important;
+    }
+
+    .el-date-range-picker__content.is-left,
+    .el-date-range-picker__content.is-right {
+      border-right: 1px solid var(--date-picker-border) !important;
+      background: var(--background-secondary);
+    }
+
+    .el-date-range-picker__header {
+      color: var(--font-white);
+    }
+
+    .el-date-table th {
+      color: var(--font-white);
+      border-bottom: 1px solid #293f6f !important;
+    }
+
+    .el-date-table td.available {
+      width: 14px;
+      height: 14px;
+      font-size: 12px;
+      font-family: Source Han Sans CN;
+      font-weight: bold;
+      color: var(--font-white);
+
+      &:hover {
+        color: var(--font-white);
+      }
+    }
+
+    .el-date-table td.next-month,
+    .el-date-table td.prev-month {
+      color: var(--font-default-color);
+    }
+
+    .el-date-table td.in-range div,
+    .el-date-table td.in-range div:hover,
+    .el-date-table.is-week-mode .el-date-table__row.current div,
+    .el-date-table.is-week-mode .el-date-table__row:hover div {
+      background-color: #4c77b3 !important;
+    }
+
+    .el-picker-panel__body-wrapper.el-picker-panel__body.el-date-range-picker__time-picker-wrap.el-date-range-picker__editor .el-input__inner {
+      background-color: var(--background-secondary) !important;
+      color: var(--font-white) !important;
+      border: 1px solid var(--date-picker-input-border) !important;
+
+      &:focus {
+        border-color: var(--date-picker-input-border) !important;
+        background-color: var(--background-secondary) !important;
+        color: var(--font-white) !important;
+      }
+    }
+
+    .el-picker-panel__footer {
+      background-color: var(--background-secondary) !important;
+
+      .el-picker-panel__link-btn {
+        background-color: var(--background-primary-color);
+        color: var(--font-white);
+
+        &:hover {
+          background-color: var(--background-primary-color);
+        }
+      }
+
+      .el-button {
+        width: 36px;
+        height: 18px;
+        font-size: 12px;
+        font-family: Source Han Sans CN;
+        font-weight: bold;
+        color: var(--font-white);
+      }
+
+      .el-button+.el-button {
+        width: 92px;
+        height: 40px;
+        background: #4c77b3 !important;
+        border: 1px solid #1475e3 !important;
+        border-radius: 20px !important;
+        color: var(--font-white) !important;
+      }
+
+      .el-button {
+        width: 92px;
+        height: 40px;
+        border: 1px solid #1475e3;
+        border-radius: 4px;
+        background: #4c77b3 !important;
+        color: var(--font-white) !important;
+      }
+
+      .el-button:hover {
+        background: #5a8bc4 !important;
+        color: var(--font-white) !important;
+      }
+
+      .el-button--text {
+        display: inline-block !important;
+        width: 92px;
+        height: 40px;
+        // border: 1px solid #1475e3;
+        border-radius: 20px !important;
+        background: transparent !important;
+        color: var(--font-white) !important;
+      }
+
+      .el-button.is-disabled.is-plain,
+      .el-button.is-disabled.is-plain:focus,
+      .el-button.is-disabled.is-plain:hover {
+        width: 92px;
+        height: 40px;
+        background: #4c77b3 !important;
+        border: 1px solid #1475e3 !important;
+        border-radius: 20px !important;
+      }
+
+      .el-button--text:hover {
+        background: rgba(99, 151, 209, 0.1) !important;
+        color: var(--font-white) !important;
+      }
+
+      .el-button--text.is-disabled,
+      .el-button--text.is-disabled:focus,
+      .el-button--text.is-disabled:hover,
+      .el-button--text:active {
+        display: inline-block !important;
+        background: transparent !important;
+        color: var(--font-white) !important;
+      }
+    }
+
+    /* 时间选择器样式 */
+    &.el-time-panel {
+      background-color: var(--background-secondary) !important;
+      border: 1px solid #93bee7 !important;
+
+      .el-time-spinner__item {
+        color: var(--font-default-color) !important;
+
+        &:hover:not(.disabled):not(.active) {
+          background: #4c77b3 !important;
+        }
+
+        &.active {
+          color: var(--font-white) !important;
+        }
+      }
+
+      .el-time-panel__btn {
+        color: var(--font-white) !important;
+
+        &.confirm {
+          background-color: #040d27 !important;
+          color: var(--font-white) !important;
+        }
+
+        &.cancel {
+          background-color: #040d27 !important;
+          color: var(--font-white) !important;
+        }
+      }
+
+      .el-time-panel__footer {
+        border-top: none !important;
+        background-color: var(--background-secondary) !important;
+      }
+
+      .el-time-panel__content::after,
+      .el-time-panel__content::before {
+        border-bottom: 1px solid #293f6f !important;
+        border-top: 1px solid #293f6f !important;
+      }
+
+      .el-time-panel__content {
+        background-color: var(--background-secondary) !important;
+      }
+    }
+  }
+
+  /* 额外的时间选择器样式覆盖 */
+  .el-time-panel {
+    background-color: var(--background-secondary) !important;
+    border: 1px solid #93bee7 !important;
+
+    .el-time-spinner__item {
+      color: var(--font-default-color) !important;
+
+      &:hover:not(.disabled):not(.active) {
+        background: #4c77b3 !important;
+      }
+
+      &.active {
+        color: var(--font-white) !important;
+      }
+    }
+
+    .el-time-panel__btn {
+      color: var(--font-white) !important;
+
+      &.confirm {
+        background-color: #040d27 !important;
+        color: var(--font-white) !important;
+      }
+
+      &.cancel {
+        background-color: #040d27 !important;
+        color: var(--font-white) !important;
+      }
+    }
+
+    .el-time-panel__footer {
+      border-top: none !important;
+      background-color: var(--background-secondary) !important;
+    }
+
+    .el-time-panel__content {
+      background-color: var(--background-secondary) !important;
+    }
+  }
+
+  /* 时间选择器的 popper 箭头样式 */
+  .el-time-panel.el-popper[x-placement^="bottom"] .popper__arrow::after {
+    border-bottom-color: var(--background-secondary) !important;
+  }
+
+  .el-time-panel.el-popper[x-placement^="top"] .popper__arrow::after {
+    border-top-color: var(--background-secondary) !important;
+  }
+
+  .el-checkbox__input.is-checked .el-checkbox__inner,
+  .el-checkbox__input.is-indeterminate .el-checkbox__inner {
+    background-color: var(--background-primary-color);
+    border-color: var(--background-primary-color);
+  }
+
+  // .el-checkbox__input.is-checked + .el-checkbox__label {
+  //     color: gray;
+  //    }
+  .el-checkbox.is-bordered.is-checked {
+    border-color: var(--background-primary-color);
+  }
+
+  .el-checkbox__input.is-focus .el-checkbox__inner {
+    border-color: var(--border-grey) !important;
+  }
+
+  // 修改复选框选中时对勾的颜色
+  .el-checkbox__inner::after {
+    border-color: var(--font-black) !important;
+  }
+
+  /* ======================== Zendesk 对话框样式自定义 ======================== */
+  iframe[title*="Zendesk"],
+  iframe[title*="zendesk"],
+  iframe[title*="Messenger"] {
+    /* 对话框阴影 */
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12) !important;
+
+    /* 对话框圆角 */
+    border-radius: 12px !important;
+
+    /* 对话框边框 */
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  }
+
+  /* Zendesk 对话框内容样式 */
+  .zd-messenger-frame {
+    /* 背景色 */
+    background-color: #ffffff !important;
+
+    /* 字体 */
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+  }
+
+
+  /* Zendesk 头部区域样式 */
+  iframe[title*="Zendesk"] div[data-testid="header"],
+  iframe[title*="Messenger"] div[role="banner"] {
+    /* 头部背景色 */
+    background: linear-gradient(135deg, #17A2B8 0%, #138496 100%) !important;
+
+    /* 头部文字颜色 */
+    color: white !important;
+
+    /* 头部高度 */
+    min-height: 60px !important;
+
+    /* 头部内边距 */
+    padding: 16px !important;
+  }
+
+  /* 移动端 Zendesk 样式 */
+  @media (max-width: 768px) {
+
+    iframe[title*="Zendesk"],
+    iframe[title*="zendesk"],
+    iframe[title*="Messenger"] {
+      /* 移动端全屏显示 */
+      width: 100vw !important;
+      height: 100vh !important;
+      top: 0 !important;
+      left: 0 !important;
+      right: 0 !important;
+      bottom: 0 !important;
+      border-radius: 0 !important;
+    }
+  }
+
+  /* 隐藏 Zendesk 客服系统生成的多余元素 */
+  textarea[readonly]:empty {
+    display: none !important;
+  }
+
+  /* 隐藏可能显示 undefined 的空 textarea */
+  textarea[readonly] {
+
+    &:empty,
+    &[value=""],
+    &[value="undefined"] {
+      display: none !important;
+    }
+  }
+
+  /* 如果是 Zendesk 特定的元素，可以更精确地隐藏 */
+  [data-testid*="launcher"],
+  [data-testid*="widget"] textarea[readonly]:empty {
+    display: none !important;
+
+    .el-dialog__headerbtn:focus .el-dialog__close,
+    .el-dialog__headerbtn:hover .el-dialog__close {
+      color: var(--primary-color);
+    }
+  }
+}
+
+.el-message-box__headerbtn:hover .el-message-box__close,
+.el-dialog__headerbtn:focus .el-dialog__close,
+.el-dialog__headerbtn:hover .el-dialog__close,
+.el-button--text {
+  color: var(--primary-color);
+}
+
+.el-dialog {
+  border-radius: 16px !important;
+}
+
+.el-loading-spinner .path {
+  stroke: var(--primary-color) !important; // 使用项目主题色
+}
+
+/* 分页组件全局样式 - 完美复刻UI设计 */
+.pagination-wrapper {
+  margin-top: 24px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  .el-pagination {
+    color: var(--font-title) !important;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    height: 40px; // 确保整个分页容器高度一致
+
+    // 总数显示样式
+    .el-pagination__total {
+      color: var(--text-primary-color) !important;
+      font-size: 16px;
+      font-weight: 500;
+      line-height: 1 !important; // 重置行高
+      margin-right: 8px;
+      height: 40px; // 与其他元素高度一致
+      display: flex !important;
+      align-items: center !important;
+      vertical-align: top !important;
+    }
+
+    // 每页显示数量选择器
+    .el-pagination__sizes {
+      margin-right: 8px;
+      height: 40px; // 确保容器高度
+      display: flex;
+      align-items: center;
+
+      .el-select {
+        height: 40px;
+
+        .el-input {
+          min-width: 120px !important;
+          height: 40px;
+
+          .el-input__inner {
+            background-color: var(--button-info-bg) !important;
+            border-color: var(--button-info-bg);
+            border-radius: 20px !important;
+            color: var(--font-title) !important;
+            font-size: 14px;
+            font-weight: 600;
+            height: 40px !important;
+            line-height: 1 !important; // 重置行高
+            text-align: center;
+            padding: 0 32px 0 16px !important;
+            display: flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            box-sizing: border-box !important;
+            vertical-align: top !important;
+
+            // &:hover {
+            //   border-color: var(--background-primary-color) !important;
+            //   background-color: var(--background-hover-light) !important;
+            // }
+
+            // &:focus {
+            //   border-color: var(--background-primary-color) !important;
+            //   box-shadow: none !important;
+            // }
+          }
+        }
+
+        // 下拉箭头样式
+        .el-input .el-select__caret {
+          color: var(--font-title) !important;
+          font-size: 14px !important;
+          font-weight: 600 !important;
+          line-height: 40px !important;
+        }
+      }
+    }
+
+    // 页码按钮容器
+    .el-pager {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+
+      li {
+        background-color: var(--button-info-bg) !important;
+        color: var(--font-title) !important;
+        border: none !important;
+        border-radius: 20px !important;
+        min-width: 40px !important;
+        width: 40px !important;
+        height: 40px !important;
+        line-height: 40px !important;
+        margin: 0 !important;
+        font-size: 14px !important;
+        font-weight: 600 !important;
+        transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1) !important;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        // &:hover {
+        //   background-color: var(--background-hover-light) !important;
+        //   color: var(--font-title) !important;
+        //   transform: translateY(-1px);
+        // }
+
+        &.active {
+          background-color: var(--background-primary-color) !important;
+          color: var(--font-black) !important;
+          font-weight: 700 !important;
+          box-shadow: 0 2px 8px rgba(var(--primary-color-rgb), 0.3);
+          width: 80px !important;
+        }
+
+        &.more {
+          border: none !important;
+          background: var(--background-input) !important;
+
+          // &:hover {
+          //   background-color: var(--background-hover-light) !important;
+          //   transform: translateY(-1px);
+          // }
+        }
+      }
+    }
+
+    // 上一页/下一页按钮
+    .btn-prev,
+    .btn-next {
+      background-color: var(--button-info-bg) !important;
+      color: var(--font-title) !important;
+      border: none !important;
+      border-radius: 32px !important;
+      min-width: 40px !important;
+      width: 40px !important;
+      height: 40px !important;
+      margin: 0 !important;
+      font-size: 16px !important;
+      font-weight: 600 !important;
+      transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1) !important;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      // &:hover {
+      //   background-color: var(--background-hover-light) !important;
+      //   color: var(--font-title) !important;
+      //   transform: translateY(-1px);
+      // }
+
+      &:disabled {
+        background-color: var(--background-disabled) !important;
+        color: var(--font-disabled) !important;
+        cursor: not-allowed !important;
+        transform: none !important;
+
+        // &:hover {
+        //   background-color: var(--background-disabled) !important;
+        //   color: var(--font-disabled) !important;
+        //   transform: none !important;
+        // }
+      }
+
+      // 箭头图标样式
+      .el-icon {
+        font-size: 14px;
+        font-weight: 700;
+      }
+    }
+
+    // 跳转功能
+    .el-pagination__jump {
+      color: var(--text-primary-color) !important;
+      font-size: 14px;
+      font-weight: 400;
+      margin-left: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      height: 40px; // 确保容器高度与按钮一致
+
+      .el-input {
+        width: 60px;
+        height: 40px; // 确保input容器高度
+
+        .el-input__inner {
+          background-color: var(--button-info-bg) !important;
+          border-color: var(--button-info-bg);
+          border-radius: 20px !important;
+          color: var(--font-title) !important;
+          font-size: 14px;
+          font-weight: 600;
+          height: 40px !important;
+          line-height: 1 !important; // 重置行高，避免继承问题
+          text-align: center;
+          padding: 0 8px !important;
+          display: flex !important;
+          align-items: center !important;
+          justify-content: center !important;
+          box-sizing: border-box !important;
+          vertical-align: top !important; // 强制顶部对齐
+
+          // &:hover {
+          //   border-color: var(--background-primary-color) !important;
+          //   background-color: var(--background-hover-light) !important;
+          // }
+
+          // &:focus {
+          //   border-color: var(--background-primary-color) !important;
+          //   box-shadow: none !important;
+          // }
+        }
+      }
+    }
+
+    // 移除默认的边距和内边距
+    .el-pagination__rightwrapper {
+      flex: 1;
+    }
+
+    // 确保所有元素垂直居中
+    >* {
+      vertical-align: middle;
+    }
+  }
+}
+
+.velmld-overlay {
+  border-radius: 16px;
+  background-color: var(--loading-mask) !important;
+}
+
+#country-select-box {
+  .el-dropdown-link {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    gap: 5px;
+
+    .country {
+      max-width: 100px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      cursor: pointer;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+
+      .areacode_row {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 14px;
+        font-weight: 500;
+        color: var(--text-primary-color);
+      }
+    }
+
+    >i {
+      margin-left: 0;
+    }
+  }
+}
+
+.el-dropdown-menu.el-popper {
+  border-radius: 8px;
+  background: var(--background-pure-white);
+  border: 1px solid var(--border-tag-gray);
+
+  .popper__arrow,
+  .popper__arrow {
+    border-bottom-color: var(--background-pure-white);
+
+    &::after {
+      border-bottom-color: var(--background-pure-white);
+    }
+  }
+
+  .country-list-box {
+    max-height: 360px;
+    overflow-y: auto;
+  }
+
+  .el-dropdown-menu__item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    .left-country {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+
+      .text {
+        color: var(--text-primary-color);
+      }
+    }
+
+    .code {
+      color: var(--text-primary-color);
+    }
+
+    &:not(.is-disabled):hover {
+      color: var(--text-primary-color);
+      background-color: var(--button-info-bg);
+    }
+
+    &.active {
+      background-color: var(--button-info-bg) !important;
+      color: var(--text-primary-color) !important;
+
+      .lang-item {
+        color: var(--text-primary-color) !important;
+      }
+    }
+  }
+}
+
+.el-popper {
+  border-radius: 8px !important;
+  background: var(--background-pure-white) !important;
+  border: 1px solid var(--border-tag-gray) !important;
+
+  .popper__arrow {
+    border-top-color: var(--border-tag-gray) !important;
+    border-bottom-color: var(--border-tag-gray) !important;
+
+    &::after {
+      border-top-color: var(--background-pure-white) !important;
+      border-bottom-color: var(--background-pure-white) !important;
+    }
+  }
+}
+
+.country-select-box.el-popper {
+  width: 360px;
+  overflow-y: scroll;
+  padding: 24px;
+  overflow: hidden;
+  border-radius: 20px;
+
+  .el-dropdown-menu__item {
+    border-radius: 20px;
+  }
+}
+
+.el-picker-panel {
+  background: var(--background-pure-white) !important;
+  border: 1px solid var(--border-tag-gray) !important;
+
+  .el-date-range-picker__time-header {
+    border-color: var(--border-tag-gray);
+
+    .el-input__inner {
+      color: var(--text-primary-color);
+      background: var(--background-input-gray);
+      border: 1px solid var(--border-tag-gray);
+    }
+
+    .el-time-panel__content {
+
+      &:after,
+      &::before {
+        border-color: var(--border-tag-gray) !important;
+      }
+    }
+
+    .el-time-panel {
+      background: var(--background-pure-white) !important;
+      border: 1px solid var(--border-tag-gray) !important;
+    }
+
+    .el-time-spinner__item {
+      color: var(--text-primary-color) !important;
+
+      &:hover {
+        background-color: var(--background-hover-light) !important;
+      }
+    }
+
+    .el-time-panel__footer {
+      border-color: var(--border-tag-gray) !important;
+
+      .el-time-panel__btn {
+        color: var(--font-disabled);
+      }
+
+      .el-time-panel__btn.confirm {
+        color: var(--font-primary-color);
+      }
+    }
+  }
+
+  .el-picker-panel__footer {
+    border-color: var(--border-tag-gray);
+    background-color: var(--background-pure-white);
+
+    .el-button.is-disabled.is-plain,
+    .el-button+.el-button {
+      border-color: var(--primary-color);
+      background-color: var(--primary-color);
+      color: var(--background-pure-black);
+
+      &:hover {
+        color: var(--background-pure-black) !important;
+      }
+    }
+  }
+
+  .el-date-table th,
+  .el-date-range-picker__content.is-left {
+    border-color: var(--border-tag-gray);
+  }
+
+  .el-picker-panel__icon-btn,
+  .el-date-range-picker__header div {
+    color: var(--text-primary-color);
+  }
+
+  .el-date-table td.today span,
+  .el-date-table td.available:hover,
+  .el-picker-panel__icon-btn:hover {
+    color: var(--primary-text-color);
+  }
+
+  .el-date-table td.end-date span,
+  .el-date-table td.start-date span,
+  .el-date-table td.in-range div:hover {
+    color: #000000 !important;
+    background-color: var(--primary-color) !important;
+  }
+
+  .el-date-table td.in-range div {
+    background-color: var(--border-tag-gray);
+  }
+}
+
+.el-date-editor .el-range-input {
+  color: var(--text-primary-color);
+}
+
+.el-loading-mask {
+  background-color: var(--loading-mask) !important;
+}
+
+.el-notification {
+  border-color: var(--border-grey) !important;
+  background-color: var(--background-input-gray) !important;
+
+  .el-notification__title {
+    color: var(--text-primary-color);
+  }
+
+  .el-notification__content {
+    color: var(--font-subtitle);
+  }
+}
+
+.geetest_box_wrap .geetest_box .geetest_header .geetest_status_bar {
+  background-color: var(--primary-color);
+}
+
+.geetest_box_wrap .geetest_slide .geetest_slider .geetest_track .geetest_btn,
+.geetest_captcha.geetest_customTheme .geetest_slide .geetest_btn:hover {
+  background-image: linear-gradient(180deg, var(--primary-color) 0%, var(--primary-color) 100%) !important;
+}
+
+.geetest_captcha.geetest_fail .geetest_header .geetest_status_bar {
+  background-color: var(--status-error) !important;
+}
+
+input:-webkit-autofill {
+  -webkit-text-fill-color: var(--font-lv2-color) !important;
+  transition: background-color 9999s ease-out 0s, color 9999s ease-out 0s !important;
+  -webkit-box-shadow: 0 0 0 1000px var(--background-input-gray) inset !important;
+}
+
+input:-webkit-autofill:focus {
+  -webkit-text-fill-color: var(--font-lv2-color) !important;
+  -webkit-box-shadow: 0 0 0 1000px var(--background-input-gray) inset !important;
+}
+
+/* Firefox */
+input:-moz-autofill {
+  -webkit-text-fill-color: var(--font-lv2-color) !important;
+  box-shadow: 0 0 0 1000px var(--background-input-gray) inset !important;
+}

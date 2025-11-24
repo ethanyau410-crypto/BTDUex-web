@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      http-equiv="Permissions-Policy"
+      content="payment=(self 'https://lc-v2.stg.pg.blockdance.io')"
+    />
+    <title>支付网关示例</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 20px;
+      }
+      .container {
+        max-width: 800px;
+        margin: 0 auto;
+        height: 600px;
+        position: relative;
+      }
+      .lc-iframe {
+        -ms-overflow-style: none; /* IE and Edge */
+        scrollbar-width: none; /* Firefox */
+        display: none;
+        width: 100%;
+        height: 100%;
+        border: none;
+      }
+      button {
+        padding: 10px 15px;
+        background-color: #4caf50;
+        color: white;
+        border: none;
+        cursor: pointer;
+        margin-bottom: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>支付网关示例</h1>
+      <button id="startPayment">开始支付</button>
+
+      <iframe
+        id="lcIframe"
+        src="https://lc-v2.stg.pg.blockdance.io"
+        class="lc-iframe"
+        allow="clipboard-read; clipboard-write; payment"
+      ></iframe>
+    </div>
+
+    <script>
+      // 定义事件类型常量
+      const EVENT_TYPE = {
+        PAGE_LOADED: "page_loaded",
+        SSO_LOGIN_SUCCESS: "logged_in_success",
+        SSO_LOGIN_FAILURE: "logged_in_failure",
+        KYC_REQUIRED: "kyc_required",
+        ORDER_CANCELLED: "order_cancelled",
+        ORDER_CONFIRMED: "order_confirmed",
+        ORDER_COMPLETED: "order_completed",
+        ADDRESS_COPIED: "addr_copied"
+      };
+
+      // 创建SSO哈希的函数 (客户端示例，实际应该在服务器端完成)
+      function createSSOHash(ssoCustomerId, secretKey) {
+        // 注意：在实际应用中，这应该在服务器端完成
+        // 这里仅作为示例，客户端不应直接处理密钥
+        const encoder = new TextEncoder();
+        const data = encoder.encode(ssoCustomerId);
+        const key = encoder.encode(secretKey);
+
+        // 使用Web Crypto API创建哈希（仅作示例，实际应在服务器端完成）
+        return crypto.subtle
+          .importKey("raw", key, { name: "HMAC", hash: "SHA-256" }, false, [
+            "sign"
+          ])
+          .then(key => {
+            return crypto.subtle.sign("HMAC", key, data);
+          })
+          .then(signature => {
+            return Array.from(new Uint8Array(signature))
+              .map(b => b.toString(16).padStart(2, "0"))
+              .join("");
+          });
+      }
+
+      // 初始化事件监听器
+      window.addEventListener("message", handleMessage);
+
+      // 处理iframe消息的函数
+      function handleMessage(event) {
+        const { data } = event;
+        const { type } = data;
+
+        if (!type) {
+          return;
+        }
+
+        console.log("收到消息类型:", type);
+
+        if (type === EVENT_TYPE.PAGE_LOADED) {
+          console.log("页面已完全加载");
+        }
+
+        if (type === EVENT_TYPE.SSO_LOGIN_SUCCESS) {
+          const iframe = document.getElementById("lcIframe");
+          iframe.style.display = "block";
+          console.log("登录成功");
+        }
+
+        if (type === EVENT_TYPE.SSO_LOGIN_FAILURE) {
+          alert("登录失败: " + JSON.stringify(data.errorCode));
+        }
+
+        if (type === EVENT_TYPE.KYC_REQUIRED) {
+          const iframe = document.getElementById("lcIframe");
+          iframe.style.display = "block";
+          console.log("需要KYC验证");
+        }
+
+        if (type === EVENT_TYPE.ORDER_CANCELLED) {
+          const iframe = document.getElementById("lcIframe");
+          iframe.style.display = "none";
+          console.log("订单已取消");
+        }
+
+        if (type === EVENT_TYPE.ORDER_CONFIRMED) {
+          console.log("订单已确认");
+        }
+
+        if (type === EVENT_TYPE.ORDER_COMPLETED) {
+          const iframe = document.getElementById("lcIframe");
+          iframe.src = "https://lc-v2.stg.pg.blockdance.io";
+          iframe.style.display = "none";
+          console.log("订单已完成");
+        }
+
+        if (type === EVENT_TYPE.ADDRESS_COPIED) {
+          console.log("地址已复制");
+        }
+      }
+
+      // 开始支付按钮事件
+      document
+        .getElementById("startPayment")
+        .addEventListener("click", async function() {
+          const iframe = document.getElementById("lcIframe");
+
+          // 示例数据
+          const merchantId = "5530"; // 使用文档中提供的商户ID
+          const ssoCustomerId = "cust" + Date.now(); // 生成唯一客户ID
+          const secretKey = "Z!1B!EvxT57clKY5uZy8Jv2jb4V741c#"; // 使用文档中提供的密钥
+
+          // 在实际应用中，应该从服务器获取哈希值
+          const ssoHash = await createSSOHash(ssoCustomerId, secretKey);
+
+          // 准备支付数据
+          const payload = {
+            type: "sso_login",
+            merchant_id: merchantId,
+            sso_customer_id: ssoCustomerId,
+            sso_hash: ssoHash,
+            email_address: "customer@example.com",
+            customer_first_name: "张",
+            customer_surname: "三",
+            dob: "1990-1-1",
+            order_type: "0", // 0: on-ramp
+            wallet_address: "0x1234567890abcdef1234567890abcdef12345678",
+            sso_order_id: "ORD" + Date.now(),
+            order_amount: "50.00",
+            currency: "USD",
+            crypto_currency: "USDT",
+            // 可选字段
+            address_line1: "北京市朝阳区",
+            country: "CN",
+            zip: "100000",
+            city: "北京",
+            include: true
+          };
+
+          console.log("发送支付数据:", payload);
+
+          // 方法1: 使用postMessage
+          iframe.style.display = "block";
+          iframe.contentWindow.postMessage(payload, "*");
+
+          // 方法2: 使用URL查询参数
+          // const params = new URLSearchParams(payload);
+          // const decodedQuery = decodeURIComponent(params.toString());
+          // iframe.src = 'https://lc-v2.stg.pg.blockdance.io?' + decodedQuery;
+          // iframe.style.display = 'block';
+        });
+    </script>
+  </body>
+</html>

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 .DS_Store
 node_modules/
 /dist/
@@ -15,4 +16,23 @@ yarn-error.log*
 
 helper.json
 .specstory
+=======
+.DS_Store
+node_modules/
+/dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor directories and files
+.idea
+.vscode
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+helper.json
+.specstory
+>>>>>>> 53f5034 (first-commit)
 .txt

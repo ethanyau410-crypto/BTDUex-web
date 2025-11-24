@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <!DOCTYPE html>
 <html lang="en">
   <head>
@@ -223,3 +224,230 @@
 </script> -->
 
 </html>
+=======
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,minimum-scale=1,user-scalable=no,viewport-fit=cover">
+    <meta name="robots" content="all">
+    <meta name="google-site-verification" content="cUQJKX8qmy7fkIwfRw9lcvpfPZkyF8hVpsibQdZK58s" />
+    <meta name="google-site-verification" content="dNWZdjslFHHMtJ6FCnTgAG91BuYKEx_dIHfI5zvOlwc" />
+    <title>BTDUex Exchange</title>
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="icon" type="image/ico" href="/BTDUex.ico" />
+    <link rel="icon" type="image/svg+xml" id="favicon" href="">
+    <meta
+      name="description"
+      content="BTDUex prioritizes security as its cornerstone, ensuring the utmost trust in our Crypto-Asset Exchange. We are dedicated to building the world's most reliable platform, empowering users to trade cryptocurrencies with confidence."
+    />
+    <meta
+      http-equiv="keywords"
+      content="BTDUex, BTDUex Exchange, Blockchain Crypto Exchange, Cryptocurrency Exchange, Bitcoin Trading, Ethereum price trend, BTC price, ETH wallet registration"
+    />
+    <!-- <meta http-equiv="Permissions-Policy" content="payment=(self 'https://lc-v2.stg.pg.blockdance.io')">
+    <meta http-equiv="Content-Security-Policy" content="frame-src https://lc-v2.stg.pg.blockdance.io"> -->
+  </head>
+
+  <body>
+    <div id="app"></div>
+  </body>
+  <script type="text/javascript" src="/static/charting_library/charting_library.js"></script>
+  <script type="text/javascript" src="/static/datafeeds/udf/dist/bundle.js"></script>
+  <!-- 极验 -->
+  <script type="text/javascript" src="/static/gt4.js"></script>
+
+  <script type="text/javascript" src="/static/js/others/socket.io.js"></script>
+
+  <script
+    type="text/javascript"
+    src="/static/js/libs/thirdpart/mobileimsdk-web/lib/jquery-3.6.min.js"
+  ></script>
+
+  <script
+    type="text/javascript"
+    src="/static/js/libs/thirdpart/jquery.cookie.js"
+  ></script>
+  <script
+    type="text/javascript"
+    src="/static/js/libs/thirdpart/jquery.jsonp-2.4.0.min.js"
+  ></script>
+
+  <script
+    type="text/javascript"
+    src="/static/js/libs/thirdpart/uploadify5/jquery.uploadifive.js"
+  ></script>
+
+  <script
+    type="text/javascript"
+    src="/static/js/jquery.peity.min.js"
+  ></script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-F0VQC8L9VP"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-F0VQC8L9VP');
+  </script>
+  <!-- 客服 -->
+  <!-- Start of btduex2025 Zendesk Widget script -->
+  <!-- Start of btduex2025 Zendesk Widget script -->
+  <script id="ze-snippet" src="https://static.zdassets.com/ekr/snippet.js?key=147b664d-b954-47d0-876a-332d944beb96"> </script>
+  <!-- End of btduex2025 Zendesk Widget script -->
+  <script>
+    // Zendesk 样式配置
+    window.zESettings = {
+      messenger: {
+        // 对话框样式配置
+        styling: {
+          // 主题颜色
+          primaryColor: '#17A2B8',
+          // 对话框位置
+          position: { horizontal: 'right', vertical: 'bottom' },
+          // 偏移量
+          offset: { horizontal: '20px', vertical: '20px' },
+          // 圆角
+          borderRadius: '8px'
+        },
+        // 对话框行为
+        behavior: {
+          // 自动隐藏启动器
+          hideLauncher: true
+        },
+        // 头部配置
+        header: {
+          // 头部标题
+          title: 'BTDUex 客服支持',
+          // 头部副标题
+          subtitle: '我们随时为您提供帮助',
+          // 显示关闭按钮
+          showCloseButton: true
+        }
+      }
+    };
+    
+    // 确保对话框初始是关闭状态
+    setTimeout(() => {
+      if (typeof zE !== 'undefined') {
+        // console.log('✅ Zendesk 加载成功');
+        zE('messenger', 'close'); // 确保对话框关闭，只显示图标
+      } else {
+        // console.warn('❌ Zendesk 加载失败');
+      }
+    }, 1000);
+  </script>
+  <script>
+//    function GetUrlRelativePath(){
+//       var url = new URL(window.location.href);
+
+//       var pathname = url.pathname;
+
+//       // 使用字符串操作获取目标内容
+//       var parts = pathname.split('/');
+//       var targetContent = parts[1]; // 第一个斜杠后第二个斜杠前的内容
+//     return targetContent
+// 　　}
+    var language = 'zh-cn';
+    language = localStorage.getItem('language')
+    var langHtml = 'en'
+    if(language == 'zh-cn'||language == 'zh-hk'){
+      langHtml = 'zh'
+    }else if(language == 'fa'){
+      langHtml = 'fa'
+    }else{
+      langHtml = 'en'
+    }
+    let htmlDom = document.getElementsByTagName("html")[0];
+    if(htmlDom){
+      htmlDom.setAttribute('lang',langHtml)
+      if(language == 'fa' || language == 'ar-ae'){
+        htmlDom.setAttribute('dir','rtl')
+      }else{
+        htmlDom.setAttribute('dir','ltr')
+      }
+    }
+    
+    // 动态切换favicon基于主题
+    window.updateFavicon = function() {
+      const theme = localStorage.getItem('theme') || 'default';
+      
+      // 移除所有现有的favicon
+      const existingFavicons = document.querySelectorAll('link[rel*="icon"]');
+      existingFavicons.forEach(link => link.remove());
+      
+      let iconPath;
+      if (theme === 'dark') {
+        // 黑色主题使用黑色logo
+        iconPath = '/logo.svg';
+      } else {
+        // 白色主题使用白色logo
+        iconPath = '/logo.svg';
+      }
+      
+      const timestamp = new Date().getTime();
+      
+      // 标准SVG favicon
+      const svgFavicon = document.createElement('link');
+      svgFavicon.rel = 'icon';
+      svgFavicon.type = 'image/svg+xml';
+      svgFavicon.href = iconPath + '?v=' + timestamp;
+      document.head.appendChild(svgFavicon);
+      
+      // 传统shortcut icon
+      const shortcutIcon = document.createElement('link');
+      shortcutIcon.rel = 'shortcut icon';
+      shortcutIcon.href = iconPath + '?v=' + timestamp;
+      document.head.appendChild(shortcutIcon);
+      
+      // Apple Touch Icon (移动端)
+      const appleIcon = document.createElement('link');
+      appleIcon.rel = 'apple-touch-icon';
+      appleIcon.href = iconPath + '?v=' + timestamp;
+      document.head.appendChild(appleIcon);
+    }
+    
+    // 页面加载时设置favicon
+    updateFavicon();
+    
+    // 监听主题变化
+    window.addEventListener('storage', function(e) {
+      if (e.key === 'theme') {
+        updateFavicon();
+      }
+    });
+    
+    // 监听主题变化的另一种方式（如果直接修改localStorage）
+    const originalSetItem = localStorage.setItem;
+    localStorage.setItem = function(key, value) {
+      originalSetItem.apply(this, arguments);
+      if (key === 'theme') {
+        updateFavicon();
+      }
+    };
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-17735453322"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-17735453322');
+</script>
+<!-- 调试 -->
+<!-- <script src="https://unpkg.com/vconsole@latest/dist/vconsole.min.js"></script>
+<script>
+  // VConsole 默认会挂载到 `window.VConsole` 上
+  var vConsole = new window.VConsole();
+  // 接下来即可照常使用 `console` 等方法
+  console.log('Hello world');
+
+  // 结束调试后，可移除掉
+  vConsole.destroy();
+</script> -->
+
+</html>
+>>>>>>> 53f5034 (first-commit)

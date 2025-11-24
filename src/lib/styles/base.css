@@ -1,0 +1,211 @@
+/*盒子模型*/
+.bm {
+  display: -webkit-box;
+  display: -moz-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+}
+
+/*盒子模型内元素 - 是否垂直排列 - 使用ver后盒子模型内元素垂直、水平排序对调*/
+.bm-ver {
+  -webkit-flex-direction: column;
+  flex-direction: column;
+}
+
+/*盒子模型内元素 - 垂直方向排序 - 垂直居中*/
+.bm-ac {
+  -webkit-align-items: center;
+  align-items: center;
+}
+
+/*盒子模型内元素 - 垂直方向排序 - 位于底边*/
+.bm-ae {
+  -webkit-align-items: flex-end;
+  align-items: flex-end;
+}
+
+/*盒子模型内元素 - 水平方向排序 - 水平居中*/
+.bm-pc {
+  -webkit-justify-content: center;
+  justify-content: center;
+}
+
+/*盒子模型内元素 - 水平方向排序 - 位于末尾*/
+.bm-pe {
+  -webkit-justify-content: flex-end;
+  justify-content: flex-end;
+}
+
+/*盒子模型内元素 - 水平方向排序 - 两端对齐*/
+.bm-pa {
+  -webkit-justify-content: space-between;
+  justify-content: space-between;
+}
+
+.bm-pj {
+  -webkit-justify-content: space-between;
+  justify-content: space-between;
+}
+
+/* 盒子模型内元素 - 换行 */
+.bm-wrap {
+  flex-wrap: wrap;
+}
+
+/* 盒子模型内元素 - 换行 */
+.bm-auto {
+  flex: 0 0 auto;
+}
+
+/*盒子模型内元素 - 空间大小分配比例*/
+.bm-f1 {
+  -webkit-flex: 1;
+  flex: 1;
+}
+
+.bm-f2 {
+  -webkit-flex: 2;
+  flex: 2;
+}
+
+.bm-f3 {
+  -webkit-flex: 3;
+  flex: 3;
+}
+
+.bm-f4 {
+  -webkit-flex: 4;
+  flex: 4;
+}
+
+/*盒子模型内元素 - 背景图片类别*/
+.bm-img {
+  -webkit-background-size: contain;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+/*盒子模型内元素 - 水平排列方向*/
+.bm-rev {
+  -webkit-flex-direction: row;
+  flex-direction: row;
+}
+
+.flex-auto {
+  flex: 0 0 auto;
+}
+
+.h100 {
+  height: 100%;
+}
+
+.w100 {
+  width: 100%;
+}
+
+.mt_10 {
+  margin-top: 10px;
+}
+
+.mb_10 {
+  margin-bottom: 10px;
+}
+
+.ml_10 {
+  margin-left: 10px;
+}
+
+.mr_10 {
+  margin-right: 10px;
+}
+
+.mt_20 {
+  margin-top: 20px;
+}
+
+.mb_20 {
+  margin-bottom: 20px;
+}
+
+.ml_20 {
+  margin-left: 20px;
+}
+
+.mr_20 {
+  margin-right: 20px;
+}
+
+.mb_50 {
+  margin-bottom: 50px;
+}
+
+.clearfix {
+  &::after {
+    visibility: hidden;
+    display: block;
+    font-size: 0;
+    content: " ";
+    clear: both;
+    height: 0;
+  }
+}
+
+.moreColor {
+  color: var(--up-color) !important;
+  direction: ltr;
+  text-align: left;
+  display: inline-block;
+}
+
+.lossColor {
+  color: var(--down-color) !important;
+  direction: ltr;
+  text-align: left;
+  display: inline-block;
+}
+
+.ltr-text {
+  direction: ltr;
+  text-align: left;
+  display: inline-block;
+}
+
+.fa-style .moreColor {
+  color: var(--up-color) !important;
+  direction: ltr;
+  text-align: right;
+  display: inline-block;
+}
+
+.fa-style .lossColor {
+  color: var(--down-color) !important;
+  direction: ltr;
+  text-align: right;
+  display: inline-block;
+}
+
+.vue-slider {
+  padding: 0.16rem;
+  height: 0.0533rem;
+}
+
+.vue-slider .vue-slider-rail {
+  border-radius: 0.4rem;
+}
+
+.vue-slider .vue-slider-dot {
+  width: 0.32rem !important;
+  height: 0.32rem !important;
+}
+
+.vue-slider .vue-slider-dot-tooltip-top {
+  top: -0.2667rem;
+}
+
+.vue-slider .vue-slider-dot-tooltip-inner {
+  padding: 0.0533rem 0.1333rem;
+  border-radius: 0.1333rem;
+  min-width: 0.5333rem;
+}

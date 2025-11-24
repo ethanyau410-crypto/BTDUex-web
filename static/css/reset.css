@@ -1,0 +1,69 @@
+[class^="dateRangeWrapper-"]{
+  display: none !important;
+}
+@font-face {
+  font-family: HarmonyOS Sans;
+  src: url(/static/fonts/HarmonyOS_Sans_Bold.ttf) format("truetype");
+  font-weight: 700;
+  font-style: normal
+}
+
+@font-face {
+  font-family: HarmonyOS Sans;
+  src: url(/static/fonts/HarmonyOS_Sans_Medium.ttf) format("truetype");
+  font-weight: 500;
+  font-style: normal
+}
+
+@font-face {
+  font-family: HarmonyOS Sans;
+  src: url(/static/fonts/HarmonyOS_Sans_Regular.ttf) format("truetype");
+  font-weight: 400;
+  font-style: normal
+}
+body{
+  background-color: var(--background-color) !important;
+  font-family:"HarmonyOS Sans","Open Sans","Helvetica Neue",Helvetica,Arial,sans-serif
+}
+.series .logoAndTitlesWrapper{
+  font-weight: 500;
+}
+  .title{
+    font-weight: 500 !important;
+  }
+
+/* TradingView 官方青色主题配置 - 基于官方文档 */
+
+/* 亮色主题配置 */
+:root:not(.theme-dark) {
+    --tv-color-platform-background: #ffffff; /* 主背景保持白色 */
+    --tv-color-pane-background: #ffffff; /* 工具栏背景色 */
+    --tv-color-pane-background-secondary: #f8f9fa; /* 工具栏其他背景色 */
+    --tv-color-toolbar-button-background-hover: rgba(35, 38, 47, 0.1); /* 工具栏按钮悬停效果 */
+    --tv-color-toolbar-button-background-secondary-hover: rgba(35, 38, 47, 0.15); /* 工具栏按钮其他悬停颜色 */
+    --tv-color-toolbar-button-background-expanded: #23262F; /* 活动按钮背景效果 */
+    --tv-color-toolbar-button-text: #5e697b; /* 工具栏按钮文本和图标颜色 */
+    --tv-color-toolbar-button-text-hover: #ffffff; /* 悬停时文本和图标颜色 */
+    --tv-color-toolbar-button-text-active: #ffffff; /* 活动工具栏按钮文本和图标颜色 */
+    --tv-color-toolbar-button-text-active-hover: #ffffff; /* 活动按钮悬停时文本和图标颜色 */
+    --tv-color-item-active-text: #ffffff; /* 切换工具栏按钮文本颜色 */
+    --tv-color-toolbar-toggle-button-background-active: #23262F; /* 切换工具栏按钮填充颜色 */
+    --tv-color-toolbar-toggle-button-background-active-hover: rgba(35, 38, 47, 0.8); /* 切换按钮悬停时填充颜色 */
+}
+
+/* 暗色主题青色配置 */
+.theme-dark:root {
+    --tv-color-platform-background: #1a1a1a; /* 主背景保持深色 */
+    --tv-color-pane-background: #1a1a1a; /* 工具栏背景色 */
+    --tv-color-pane-background-secondary: #2a2a2a; /* 工具栏其他背景色 */
+    --tv-color-toolbar-button-background-hover: rgba(7, 240, 255, 0.1); /* 工具栏按钮悬停效果 */
+    --tv-color-toolbar-button-background-secondary-hover: rgba(7, 240, 255, 0.15); /* 工具栏按钮其他悬停颜色 */
+    --tv-color-toolbar-button-background-expanded: rgba(7, 240, 255, 0.1); /* 活动按钮悬停效果 */
+    --tv-color-toolbar-button-text: #b0b0b0; /* 工具栏按钮文本和图标颜色 */
+    --tv-color-toolbar-button-text-hover: #07F0FF; /* 悬停时文本和图标颜色 */
+    --tv-color-toolbar-button-text-active: #07F0FF; /* 活动工具栏按钮文本和图标颜色 */
+    --tv-color-toolbar-button-text-active-hover: #07F0FF; /* 活动按钮悬停时文本和图标颜色 */
+    --tv-color-item-active-text: #07F0FF; /* 切换工具栏按钮文本颜色 */
+    --tv-color-toolbar-toggle-button-background-active: rgba(7, 240, 255, 0.2); /* 切换工具栏按钮填充颜色 */
+    --tv-color-toolbar-toggle-button-background-active-hover: rgba(7, 240, 255, 0.3); /* 切换按钮悬停时填充颜色 */
+}
